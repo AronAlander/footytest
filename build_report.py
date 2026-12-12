@@ -8375,7 +8375,10 @@ def current_xg_source(db, league):
     matches played in it -- counted from TheSportsDB's results and from
     Understat's own rows for the same season, whichever is more, so neither
     a slow results feed nor a frozen Understat can let a half-fetched league
-    through. Reads main tables only, so an archive page gets the same answer
+    through. Only matches played before FotMob's last fetch count: when FotMob
+    itself goes away (it did on 2026-12-01) its rows stop growing while the
+    results go on, and falling back to Understat's older rows would move the
+    page backwards. Reads main tables only, so an archive page gets the same answer
     as the live one; the season views keep the archives on their own season.
     """
     if league not in UNDERSTAT_LEAGUES:
@@ -8390,9 +8393,10 @@ def current_xg_source(db, league):
         (league,)).fetchone()[0]
     if understat_season is not None and understat_season > season:
         return "understat"
-    held = db.execute(
-        "SELECT COUNT(DISTINCT match_id) FROM main.fotmob_team_matches "
-        "WHERE league = ? AND season = ?", (league, season)).fetchone()[0]
+    held, fetched = db.execute(
+        "SELECT COUNT(DISTINCT match_id), MAX(fetched_at) "
+        "FROM main.fotmob_team_matches "
+        "WHERE league = ? AND season = ?", (league, season)).fetchone()
     understat_held = db.execute(
         "SELECT COUNT(*) FROM main.understat_team_matches "
         "WHERE league = ? AND season = ? AND home_away = 'h'",
@@ -8401,8 +8405,9 @@ def current_xg_source(db, league):
         played = db.execute(
             "SELECT COUNT(*) FROM main.matches WHERE league = ? "
             "AND home_score IS NOT NULL AND season = (SELECT MAX(season) "
-            "FROM main.matches WHERE league = ? AND home_score IS NOT NULL)",
-            (league, league)).fetchone()[0]
+            "FROM main.matches WHERE league = ? AND home_score IS NOT NULL) "
+            "AND match_date < ?",
+            (league, league, (fetched or "9999")[:10])).fetchone()[0]
     except sqlite3.Error:
         played = 0          # no results feed in this database
     needed = max(played, understat_held)
@@ -10039,6 +10044,38 @@ def understat_held_badge(db, now=None):
     return ""
 
 
+def fotmob_held_badge(db, now=None):
+    """The same warning for FotMob, which keeps its stored data the same way.
+
+    Dated from the player leaderboards as well as the matches: those are
+    rewritten by every fetch that works, while the match rows stand still
+    through any week without a match, and that is not an outage.
+    """
+    leagues = _fotmob_leagues(db) + ["Allsvenskan"]
+    try:
+        raw = db.execute(
+            "SELECT MAX(f) FROM (SELECT MAX(fetched_at) f FROM main.fotmob_team_matches "
+            "UNION ALL SELECT MAX(fetched_at) FROM main.fotmob_players)").fetchone()[0]
+        stamp = datetime.fromisoformat(raw) if raw else None
+    except (sqlite3.Error, ValueError):
+        return ""
+    if stamp is None:
+        return ""
+    if stamp.tzinfo is None:
+        stamp = stamp.replace(tzinfo=timezone.utc)
+    now = now or datetime.now(timezone.utc)
+    if (now - stamp).total_seconds() / 3600 <= STALE_HOURS:
+        return ""
+    which = ("All" if len(leagues) > len(UNDERSTAT_LEAGUES)
+             else " and ".join([", ".join(leagues[:-1]), leagues[-1]]
+                               if len(leagues) > 1 else leagues))
+    return (f"<span class='badge badge-held' title='FotMob has not given out "
+            f"data since, so expected goals, shots, line-ups and player "
+            f"numbers stop there. Results, tables and fixtures come from "
+            f"elsewhere and are up to date'>{escape(which)} xG as of "
+            f"{stamp.day} {stamp:%B} — FotMob unreachable</span>")
+
+
 def build_page(db, nav, generated, archive_label=None, frozen=None):
     """The full dashboard HTML. archive_label (e.g. '2018/19') switches to the
     archive layout: no volatile 'Updated' badge, so the file only changes when
@@ -10138,6 +10175,7 @@ def build_page(db, nav, generated, archive_label=None, frozen=None):
     badges = "".join(f"<span class='badge'>{escape(t)}</span>" for t in badge_texts)
     if not archive:
         badges += understat_held_badge(db)
+        badges += fotmob_held_badge(db)
     # the archive pages are frozen snapshots of a finished season; a running
     # list of what changed this week belongs on the live dashboard only
     whats_new = "" if archive else changelog_block(changelog_entries())

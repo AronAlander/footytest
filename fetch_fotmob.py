@@ -42,6 +42,7 @@ import json
 import sqlite3
 import sys
 import time
+import urllib.error
 import urllib.parse
 import urllib.request
 from datetime import date, datetime, timezone
@@ -442,6 +443,13 @@ def get_json(url):
     if raw[:2] == b"\x1f\x8b":
         raw = gzip.decompress(raw)
     return json.loads(raw)
+
+
+def refused(error):
+    """FotMob answered, and the answer was no. Since 2026-12-01 its API wants
+    a token only its own site signs, and everything else gets a 401. Asking
+    again for the next league would get the same reply, so one is enough."""
+    return isinstance(error, urllib.error.HTTPError) and error.code in (401, 403)
 
 
 def poisson_xpts(xg_for, xg_against, max_goals=10):
@@ -865,6 +873,36 @@ def seasons_from_args(argv):
     return [SEASON]
 
 
+def stored_fetch(db, league):
+    """When this league was last fetched, any season, or None if it never was.
+
+    Any season, because Allsvenskan's flips on 1 January, months before the
+    new one has a match to store: an outage then is still an outage."""
+    return db.execute(
+        "SELECT MAX(fetched_at) FROM fotmob_team_matches WHERE league = ?",
+        (league,)).fetchone()[0]
+
+
+def fetch_or_keep(db, lg, fetched_at, refresh_budget):
+    """fetch_season, but an unreachable FotMob keeps the stored rows.
+
+    Returns (matches refreshed, whether FotMob refused us). The same rule as
+    fetch_understat.py: only a network error qualifies, the build says how
+    old the numbers are, and having nothing stored is still fatal. A reply
+    that parses into the wrong shape means the feed changed, and stops the
+    run as before."""
+    try:
+        return fetch_season(db, lg, fetched_at, refresh_budget=refresh_budget) or 0, False
+    except OSError as error:
+        db.rollback()
+        held = stored_fetch(db, lg.name)
+        if held is None:
+            raise
+        print(f"  {lg.name}: FotMob unreachable ({error}); "
+              f"keeping the data stored on {held}")
+        return 0, refused(error)
+
+
 def main() -> None:
     DATA_DIR.mkdir(exist_ok=True)
     db = sqlite3.connect(DB_PATH)
@@ -875,15 +913,19 @@ def main() -> None:
     # the refresh budget is for the run, not for each season: newest season
     # first, and whatever is left over goes to the older ones
     budget = 10 ** 6 if "--refresh-all" in sys.argv[1:] else REFRESH_PER_RUN
-    for season in sorted(seasons_from_args(sys.argv[1:]), reverse=True):
-        budget -= fetch_season(db, allsvenskan(season), fetched_at,
-                               refresh_budget=budget) or 0
+    leagues = [allsvenskan(season) for season
+               in sorted(seasons_from_args(sys.argv[1:]), reverse=True)]
     # the big five only ever need the season being played: every earlier one
     # is Understat's. An explicit season or --backfill is about Allsvenskan
     if not any(not a.startswith("-") or a == "--backfill" for a in sys.argv[1:]):
-        for name in BIG_FIVE:
-            budget -= fetch_season(db, big_five(name), fetched_at,
-                                   refresh_budget=budget) or 0
+        leagues += [big_five(name) for name in BIG_FIVE]
+    for lg in leagues:
+        used, no_more = fetch_or_keep(db, lg, fetched_at, budget)
+        budget -= used
+        if no_more:
+            print("  FotMob is refusing requests; not asking for the rest. "
+                  "Every league keeps what is stored.")
+            break
 
     print(f"\nDatabase: {DB_PATH.name}")
     for row in db.execute(

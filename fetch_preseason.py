@@ -20,6 +20,7 @@ import gzip
 import json
 import sqlite3
 import time
+import urllib.error
 import urllib.request
 from datetime import datetime, timezone
 from pathlib import Path
@@ -164,7 +165,20 @@ def main() -> None:
     fetched_at = datetime.now(timezone.utc).isoformat(timespec="seconds")
 
     for league, league_id in LEAGUES.items():
-        fetch_league(db, league, league_id, fetched_at)
+        try:
+            fetch_league(db, league, league_id, fetched_at)
+        except OSError as error:
+            # the same rule as fetch_fotmob.py: FotMob being away, or
+            # refusing us as it has since 2026-12-01, keeps the friendlies
+            # already stored instead of stopping the whole site
+            db.rollback()
+            if not db.execute("SELECT 1 FROM preseason_matches LIMIT 1").fetchone():
+                raise
+            print(f"  {league}: FotMob unreachable ({error}); "
+                  f"keeping the stored friendlies")
+            if isinstance(error, urllib.error.HTTPError) and error.code in (401, 403):
+                print("  FotMob is refusing requests; not asking for the rest.")
+                break
 
     print(f"\nDatabase: {DB_PATH.name}")
     for row in db.execute(
