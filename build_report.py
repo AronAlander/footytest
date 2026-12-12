@@ -1309,6 +1309,12 @@ PREDICT_DEEP_POWER = 0.15     # territory term: attack scaled by (team deep
                               # on pre-2021 seasons, gain held on 2021+; PPDA
                               # tested the same way came out at exactly zero.
                               # Leagues without the metric (Allsvenskan) skip it.
+PREDICT_RESULT_WEIGHT = 0.5   # a match known only by its score counts half
+                              # of one with xG. outage_lab.py hid the xG of
+                              # the last 2 weeks to 6 months of every stored
+                              # season: 0.5 was the optimum before 2021 and
+                              # held after it, and won back about half of
+                              # what a three-month outage costs
 PREDICT_MAX_GOALS = 10        # Poisson score grid per side
 PREDICT_SHOWN = 10            # fixtures predicted per league
 PREDICT_MIN_MATCHES = 6       # matches backtest.py's and season_lab.py's
@@ -1334,10 +1340,49 @@ _predict_norm = club_names.norm
 _predict_mapping = club_names.mapping
 
 
+def _results_without_xg(db, league, xg_rows, as_of=None):
+    """Played matches the xG source does not hold, as
+    (team, match_date, home_away, scored, missed), both sides of each.
+
+    Both xG feeds went away in late 2026 while the results kept coming, so
+    these are normally none and, in an outage, everything since it began.
+    A match counts as held when its home club has an xG row within two days:
+    the feeds can differ by a day on a late kick-off, and no club plays two
+    league matches that close together.
+    """
+    try:
+        played = db.execute(
+            "SELECT match_date, home_team, away_team, home_score, away_score "
+            "FROM main.matches WHERE league = ? AND home_score IS NOT NULL "
+            "AND away_score IS NOT NULL AND match_date >= ? AND match_date < ?",
+            (league, min((r[1] for r in xg_rows), default="9999")[:10],
+             as_of.isoformat() if as_of else "9999")).fetchall()
+    except sqlite3.Error:
+        return []           # no results feed in this database
+    held = {}
+    for row in xg_rows:
+        held.setdefault(row[0], set()).add(date.fromisoformat(row[1][:10]).toordinal())
+    mapping = _predict_mapping(sorted({n for m in played for n in m[1:3]}), list(held))
+    out = []
+    for day, home, away, home_score, away_score in played:
+        h, a = mapping.get(home), mapping.get(away)
+        if not h or not a:
+            continue        # a club with no xG at all stays unpredicted
+        when = date.fromisoformat(day[:10]).toordinal()
+        if any(when + k in held[h] for k in range(-2, 3)):
+            continue
+        out.append((h, day, "h", home_score, away_score))
+        out.append((a, day, "a", away_score, home_score))
+    return out
+
+
 def _team_strengths(db, league, as_of=None):
     """Recency-weighted attack/defence strength per team — a blend of
     non-penalty xG and actual goals — plus the league's mean strength per
     team per match and its home-advantage ratio.
+
+    Matches the xG source is missing count by their goals alone, at
+    PREDICT_RESULT_WEIGHT, so an outage does not freeze the predictions.
 
     as_of=None (the live default) is deliberately unchanged from before this
     parameter existed: no upper bound on match_date, so a match played
@@ -1376,17 +1421,40 @@ def _team_strengths(db, league, as_of=None):
             (league, cutoff) + extra,
         ).fetchall()
     today = now
-    teams = {}
-    venue = {"h": [0.0, 0.0], "a": [0.0, 0.0]}  # weighted attack sum, weight
-    lg_deep_sum, lg_deep_w = 0.0, 0.0
-    for team, match_date, home_away, npxg, npxga, scored, missed, deep in rows:
+
+    def decay(match_date):
         try:
             days = (today - datetime.strptime(match_date[:10], "%Y-%m-%d").date()).days
         except (TypeError, ValueError):
+            return None
+        return 0.5 ** (max(days, 0) / PREDICT_HALF_LIFE_DAYS)
+
+    # one list of (team, venue, weight, attack, defence, deep): the xG
+    # matches as the blend, then any the feed is missing as goals
+    sides = []
+    blend_sum = goal_sum = 0.0
+    for team, match_date, home_away, npxg, npxga, scored, missed, deep in rows:
+        w = decay(match_date)
+        if w is None:
             continue
-        w = 0.5 ** (max(days, 0) / PREDICT_HALF_LIFE_DAYS)
         attack = (1 - PREDICT_GOALS_BLEND) * npxg + PREDICT_GOALS_BLEND * (scored or 0)
         defence = (1 - PREDICT_GOALS_BLEND) * npxga + PREDICT_GOALS_BLEND * (missed or 0)
+        sides.append((team, home_away, w, attack, defence, deep))
+        blend_sum += w * attack
+        goal_sum += w * (scored or 0)
+    # goals run a little above the blend (penalties, own goals), so they are
+    # brought to its level and a goals-only match cannot read as a better one
+    scale = blend_sum / goal_sum if goal_sum else 1.0
+    usable = [row for row in rows if decay(row[1]) is not None]
+    for team, match_date, home_away, scored, missed in _results_without_xg(
+            db, league, usable, as_of):
+        sides.append((team, home_away, PREDICT_RESULT_WEIGHT * decay(match_date),
+                      scale * scored, scale * missed, None))
+
+    teams = {}
+    venue = {"h": [0.0, 0.0], "a": [0.0, 0.0]}  # weighted attack sum, weight
+    lg_deep_sum, lg_deep_w = 0.0, 0.0
+    for team, home_away, w, attack, defence, deep in sides:
         rec = teams.setdefault(team, [0.0, 0.0, 0.0, 0, 0.0, 0.0])
         rec[0] += w * attack
         rec[1] += w * defence
@@ -1577,7 +1645,11 @@ def predictions_block(db, league):
         "the club's deep-completions rate relative to the league average — "
         "validated on held-out seasons, unlike pressing intensity (PPDA), "
         "which was tried the same way, carried no extra signal, and stays "
-        "out. Allsvenskan's feed has no deep-completions metric, so its "
+        "out. A match whose expected goals never arrived, because the feed "
+        "was down, counts by its score alone at "
+        f"{PREDICT_RESULT_WEIGHT:.0%} of the usual weight: less precise, but in "
+        "replayed outages clearly better than leaving it out. "
+        "Allsvenskan's feed has no deep-completions metric, so its "
         "model simply omits the term. Strengths reach back "
         f"{PREDICT_LOOKBACK_DAYS} days — nearly four seasons — with that "
         f"{PREDICT_HALF_LIFE_DAYS}-day half-life doing the forgetting, a "
