@@ -2576,6 +2576,7 @@ date,league,season,team,proj_pts,title_pct,top4_pct,bottom3_pct
 2026-12-12,Bundesliga,2026-2027,Augsburg,46.0,0.0000,0.0176,0.0080
 2026-12-13,Bundesliga,2026-2027,Augsburg,45.8,0.0000,0.0114,0.0100
 2026-12-14,Bundesliga,2026-2027,Augsburg,46.0,0.0000,0.0142,0.0100
+2026-12-15,Bundesliga,2026-2027,Augsburg,46.0,0.0000,0.0142,0.0100
 2026-08-10,Bundesliga,2026-2027,Bayer Leverkusen,63.1,0.0212,0.7342,0.0000
 2026-08-11,Bundesliga,2026-2027,Bayer Leverkusen,63.1,0.0212,0.7342,0.0000
 2026-08-12,Bundesliga,2026-2027,Bayer Leverkusen,63.1,0.0212,0.7342,0.0000
@@ -2689,6 +2690,7 @@ date,league,season,team,proj_pts,title_pct,top4_pct,bottom3_pct
 2026-12-12,Bundesliga,2026-2027,Bayer Leverkusen,66.3,0.0378,0.9170,0.0000
 2026-12-13,Bundesliga,2026-2027,Bayer Leverkusen,66.3,0.0498,0.9012,0.0000
 2026-12-14,Bundesliga,2026-2027,Bayer Leverkusen,68.3,0.1112,0.9472,0.0000
+2026-12-15,Bundesliga,2026-2027,Bayer Leverkusen,68.3,0.1112,0.9472,0.0000
 2026-08-10,Bundesliga,2026-2027,Bayern Munich,82.2,0.9240,0.9996,0.0000
 2026-08-11,Bundesliga,2026-2027,Bayern Munich,82.2,0.9240,0.9996,0.0000
 2026-08-12,Bundesliga,2026-2027,Bayern Munich,82.2,0.9240,0.9996,0.0000
@@ -2802,6 +2804,7 @@ date,league,season,team,proj_pts,title_pct,top4_pct,bottom3_pct
 2026-12-12,Bundesliga,2026-2027,Bayern Munich,79.4,0.9106,1.0000,0.0000
 2026-12-13,Bundesliga,2026-2027,Bayern Munich,77.9,0.8760,0.9996,0.0000
 2026-12-14,Bundesliga,2026-2027,Bayern Munich,76.4,0.7888,0.9986,0.0000
+2026-12-15,Bundesliga,2026-2027,Bayern Munich,76.4,0.7888,0.9986,0.0000
 2026-08-10,Bundesliga,2026-2027,Borussia Dortmund,65.8,0.0374,0.8358,0.0000
 2026-08-11,Bundesliga,2026-2027,Borussia Dortmund,65.8,0.0374,0.8358,0.0000
 2026-08-12,Bundesliga,2026-2027,Borussia Dortmund,65.8,0.0374,0.8358,0.0000
@@ -2915,6 +2918,7 @@ date,league,season,team,proj_pts,title_pct,top4_pct,bottom3_pct
 2026-12-12,Bundesliga,2026-2027,Borussia Dortmund,67.3,0.0474,0.9360,0.0000
 2026-12-13,Bundesliga,2026-2027,Borussia Dortmund,67.5,0.0660,0.9256,0.0000
 2026-12-14,Bundesliga,2026-2027,Borussia Dortmund,67.5,0.0856,0.9246,0.0000
+2026-12-15,Bundesliga,2026-2027,Borussia Dortmund,67.5,0.0856,0.9246,0.0000
 2026-08-10,Bundesliga,2026-2027,Borussia Mönchengladbach,39.9,0.0000,0.0060,0.1684
 2026-08-11,Bundesliga,2026-2027,Borussia Mönchengladbach,39.9,0.0000,0.0060,0.1684
 2026-08-12,Bundesliga,2026-2027,Borussia Mönchengladbach,39.9,0.0000,0.0060,0.1684
@@ -3028,6 +3032,7 @@ date,league,season,team,proj_pts,title_pct,top4_pct,bottom3_pct
 2026-12-12,Bundesliga,2026-2027,Borussia Mönchengladbach,28.8,0.0000,0.0000,0.7406
 2026-12-13,Bundesliga,2026-2027,Borussia Mönchengladbach,29.0,0.0000,0.0000,0.7260
 2026-12-14,Bundesliga,2026-2027,Borussia Mönchengladbach,29.0,0.0000,0.0000,0.7266
+2026-12-15,Bundesliga,2026-2027,Borussia Mönchengladbach,29.0,0.0000,0.0000,0.7266
 2026-08-10,Bundesliga,2026-2027,Eintracht Frankfurt,46.0,0.0000,0.0422,0.0462
 2026-08-11,Bundesliga,2026-2027,Eintracht Frankfurt,46.0,0.0000,0.0422,0.0462
 2026-08-12,Bundesliga,2026-2027,Eintracht Frankfurt,46.0,0.0000,0.0422,0.0462
@@ -3141,6 +3146,7 @@ date,league,season,team,proj_pts,title_pct,top4_pct,bottom3_pct
 2026-12-12,Bundesliga,2026-2027,Eintracht Frankfurt,47.5,0.0000,0.0290,0.0040
 2026-12-13,Bundesliga,2026-2027,Eintracht Frankfurt,47.6,0.0000,0.0212,0.0044
 2026-12-14,Bundesliga,2026-2027,Eintracht Frankfurt,47.6,0.0000,0.0256,0.0034
+2026-12-15,Bundesliga,2026-2027,Eintracht Frankfurt,47.6,0.0000,0.0256,0.0034
 2026-08-10,Bundesliga,2026-2027,Elversberg,34.3,0.0000,0.0002,0.4518
 2026-08-11,Bundesliga,2026-2027,Elversberg,34.3,0.0000,0.0002,0.4518
 2026-08-12,Bundesliga,2026-2027,Elversberg,34.3,0.0000,0.0002,0.4518
@@ -3254,6 +3260,7 @@ date,league,season,team,proj_pts,title_pct,top4_pct,bottom3_pct
 2026-12-12,Bundesliga,2026-2027,Elversberg,46.1,0.0000,0.0166,0.0086
 2026-12-13,Bundesliga,2026-2027,Elversberg,46.0,0.0000,0.0158,0.0076
 2026-12-14,Bundesliga,2026-2027,Elversberg,45.9,0.0000,0.0118,0.0086
+2026-12-15,Bundesliga,2026-2027,Elversberg,45.9,0.0000,0.0118,0.0086
 2026-08-10,Bundesliga,2026-2027,Freiburg,42.9,0.0000,0.0154,0.0922
 2026-08-11,Bundesliga,2026-2027,Freiburg,42.9,0.0000,0.0154,0.0922
 2026-08-12,Bundesliga,2026-2027,Freiburg,42.9,0.0000,0.0154,0.0922
@@ -3367,6 +3374,7 @@ date,league,season,team,proj_pts,title_pct,top4_pct,bottom3_pct
 2026-12-12,Bundesliga,2026-2027,Freiburg,55.2,0.0002,0.2702,0.0002
 2026-12-13,Bundesliga,2026-2027,Freiburg,57.9,0.0022,0.4048,0.0000
 2026-12-14,Bundesliga,2026-2027,Freiburg,57.9,0.0040,0.3838,0.0000
+2026-12-15,Bundesliga,2026-2027,Freiburg,57.9,0.0040,0.3838,0.0000
 2026-08-10,Bundesliga,2026-2027,Hamburg,34.7,0.0000,0.0006,0.4200
 2026-08-11,Bundesliga,2026-2027,Hamburg,34.7,0.0000,0.0006,0.4200
 2026-08-12,Bundesliga,2026-2027,Hamburg,34.7,0.0000,0.0006,0.4200
@@ -3480,6 +3488,7 @@ date,league,season,team,proj_pts,title_pct,top4_pct,bottom3_pct
 2026-12-12,Bundesliga,2026-2027,Hamburg,36.1,0.0000,0.0006,0.2364
 2026-12-13,Bundesliga,2026-2027,Hamburg,36.2,0.0000,0.0000,0.2312
 2026-12-14,Bundesliga,2026-2027,Hamburg,36.1,0.0000,0.0000,0.2288
+2026-12-15,Bundesliga,2026-2027,Hamburg,36.1,0.0000,0.0000,0.2288
 2026-08-10,Bundesliga,2026-2027,Hoffenheim,51.2,0.0000,0.1482,0.0096
 2026-08-11,Bundesliga,2026-2027,Hoffenheim,51.2,0.0000,0.1482,0.0096
 2026-08-12,Bundesliga,2026-2027,Hoffenheim,51.2,0.0000,0.1482,0.0096
@@ -3593,6 +3602,7 @@ date,league,season,team,proj_pts,title_pct,top4_pct,bottom3_pct
 2026-12-12,Bundesliga,2026-2027,Hoffenheim,44.1,0.0000,0.0088,0.0182
 2026-12-13,Bundesliga,2026-2027,Hoffenheim,44.4,0.0000,0.0068,0.0152
 2026-12-14,Bundesliga,2026-2027,Hoffenheim,47.0,0.0000,0.0210,0.0062
+2026-12-15,Bundesliga,2026-2027,Hoffenheim,47.0,0.0000,0.0210,0.0062
 2026-08-10,Bundesliga,2026-2027,Köln,41.6,0.0000,0.0092,0.1180
 2026-08-11,Bundesliga,2026-2027,Köln,41.6,0.0000,0.0092,0.1180
 2026-08-12,Bundesliga,2026-2027,Köln,41.6,0.0000,0.0092,0.1180
@@ -3706,6 +3716,7 @@ date,league,season,team,proj_pts,title_pct,top4_pct,bottom3_pct
 2026-12-12,Bundesliga,2026-2027,Köln,43.8,0.0000,0.0074,0.0204
 2026-12-13,Bundesliga,2026-2027,Köln,43.8,0.0000,0.0048,0.0192
 2026-12-14,Bundesliga,2026-2027,Köln,43.7,0.0000,0.0066,0.0178
+2026-12-15,Bundesliga,2026-2027,Köln,43.7,0.0000,0.0066,0.0178
 2026-08-10,Bundesliga,2026-2027,Mainz,48.6,0.0000,0.0796,0.0200
 2026-08-11,Bundesliga,2026-2027,Mainz,48.6,0.0000,0.0796,0.0200
 2026-08-12,Bundesliga,2026-2027,Mainz,48.6,0.0000,0.0796,0.0200
@@ -3819,6 +3830,7 @@ date,league,season,team,proj_pts,title_pct,top4_pct,bottom3_pct
 2026-12-12,Bundesliga,2026-2027,Mainz,47.2,0.0000,0.0352,0.0066
 2026-12-13,Bundesliga,2026-2027,Mainz,44.8,0.0000,0.0070,0.0136
 2026-12-14,Bundesliga,2026-2027,Mainz,44.7,0.0000,0.0088,0.0128
+2026-12-15,Bundesliga,2026-2027,Mainz,44.7,0.0000,0.0088,0.0128
 2026-08-10,Bundesliga,2026-2027,Paderborn,34.5,0.0000,0.0008,0.4378
 2026-08-11,Bundesliga,2026-2027,Paderborn,34.5,0.0000,0.0008,0.4378
 2026-08-12,Bundesliga,2026-2027,Paderborn,34.5,0.0000,0.0008,0.4378
@@ -3932,6 +3944,7 @@ date,league,season,team,proj_pts,title_pct,top4_pct,bottom3_pct
 2026-12-12,Bundesliga,2026-2027,Paderborn,35.9,0.0000,0.0000,0.2148
 2026-12-13,Bundesliga,2026-2027,Paderborn,36.0,0.0000,0.0006,0.2172
 2026-12-14,Bundesliga,2026-2027,Paderborn,35.8,0.0000,0.0000,0.2294
+2026-12-15,Bundesliga,2026-2027,Paderborn,35.8,0.0000,0.0000,0.2294
 2026-08-10,Bundesliga,2026-2027,RB Leipzig,58.9,0.0062,0.4898,0.0004
 2026-08-11,Bundesliga,2026-2027,RB Leipzig,58.9,0.0062,0.4898,0.0004
 2026-08-12,Bundesliga,2026-2027,RB Leipzig,58.9,0.0062,0.4898,0.0004
@@ -4045,6 +4058,7 @@ date,league,season,team,proj_pts,title_pct,top4_pct,bottom3_pct
 2026-12-12,Bundesliga,2026-2027,RB Leipzig,59.9,0.0040,0.6532,0.0000
 2026-12-13,Bundesliga,2026-2027,RB Leipzig,60.1,0.0060,0.6162,0.0000
 2026-12-14,Bundesliga,2026-2027,RB Leipzig,60.0,0.0102,0.5834,0.0000
+2026-12-15,Bundesliga,2026-2027,RB Leipzig,60.0,0.0102,0.5834,0.0000
 2026-08-10,Bundesliga,2026-2027,Schalke 04,31.8,0.0000,0.0000,0.5948
 2026-08-11,Bundesliga,2026-2027,Schalke 04,31.8,0.0000,0.0000,0.5948
 2026-08-12,Bundesliga,2026-2027,Schalke 04,31.8,0.0000,0.0000,0.5948
@@ -4158,6 +4172,7 @@ date,league,season,team,proj_pts,title_pct,top4_pct,bottom3_pct
 2026-12-12,Bundesliga,2026-2027,Schalke 04,26.8,0.0000,0.0000,0.8484
 2026-12-13,Bundesliga,2026-2027,Schalke 04,26.7,0.0000,0.0000,0.8650
 2026-12-14,Bundesliga,2026-2027,Schalke 04,26.8,0.0000,0.0000,0.8626
+2026-12-15,Bundesliga,2026-2027,Schalke 04,26.8,0.0000,0.0000,0.8626
 2026-08-10,Bundesliga,2026-2027,Stuttgart,61.1,0.0112,0.6240,0.0002
 2026-08-11,Bundesliga,2026-2027,Stuttgart,61.1,0.0112,0.6240,0.0002
 2026-08-12,Bundesliga,2026-2027,Stuttgart,61.1,0.0112,0.6240,0.0002
@@ -4271,6 +4286,7 @@ date,league,season,team,proj_pts,title_pct,top4_pct,bottom3_pct
 2026-12-12,Bundesliga,2026-2027,Stuttgart,50.4,0.0000,0.0840,0.0014
 2026-12-13,Bundesliga,2026-2027,Stuttgart,50.3,0.0000,0.0676,0.0008
 2026-12-14,Bundesliga,2026-2027,Stuttgart,50.4,0.0002,0.0670,0.0010
+2026-12-15,Bundesliga,2026-2027,Stuttgart,50.4,0.0002,0.0670,0.0010
 2026-08-10,Bundesliga,2026-2027,Union Berlin,39.7,0.0000,0.0060,0.1804
 2026-08-11,Bundesliga,2026-2027,Union Berlin,39.7,0.0000,0.0060,0.1804
 2026-08-12,Bundesliga,2026-2027,Union Berlin,39.7,0.0000,0.0060,0.1804
@@ -4384,6 +4400,7 @@ date,league,season,team,proj_pts,title_pct,top4_pct,bottom3_pct
 2026-12-12,Bundesliga,2026-2027,Union Berlin,26.0,0.0000,0.0000,0.8860
 2026-12-13,Bundesliga,2026-2027,Union Berlin,26.1,0.0000,0.0000,0.8828
 2026-12-14,Bundesliga,2026-2027,Union Berlin,26.0,0.0000,0.0000,0.8814
+2026-12-15,Bundesliga,2026-2027,Union Berlin,26.0,0.0000,0.0000,0.8814
 2026-08-10,Bundesliga,2026-2027,Werder Bremen,37.7,0.0000,0.0036,0.2586
 2026-08-11,Bundesliga,2026-2027,Werder Bremen,37.7,0.0000,0.0036,0.2586
 2026-08-12,Bundesliga,2026-2027,Werder Bremen,37.7,0.0000,0.0036,0.2586
@@ -4497,6 +4514,7 @@ date,league,season,team,proj_pts,title_pct,top4_pct,bottom3_pct
 2026-12-12,Bundesliga,2026-2027,Werder Bremen,46.7,0.0000,0.0244,0.0064
 2026-12-13,Bundesliga,2026-2027,Werder Bremen,46.5,0.0000,0.0174,0.0070
 2026-12-14,Bundesliga,2026-2027,Werder Bremen,44.9,0.0000,0.0074,0.0114
+2026-12-15,Bundesliga,2026-2027,Werder Bremen,44.9,0.0000,0.0074,0.0114
 2026-08-10,La Liga,2026-2027,Athletic Bilbao,56.6,0.0012,0.1730,0.0118
 2026-08-11,La Liga,2026-2027,Athletic Bilbao,56.6,0.0012,0.1730,0.0118
 2026-08-12,La Liga,2026-2027,Athletic Bilbao,56.6,0.0012,0.1730,0.0118
@@ -4610,6 +4628,7 @@ date,league,season,team,proj_pts,title_pct,top4_pct,bottom3_pct
 2026-12-12,La Liga,2026-2027,Athletic Bilbao,57.0,0.0000,0.0890,0.0004
 2026-12-13,La Liga,2026-2027,Athletic Bilbao,56.4,0.0000,0.0890,0.0000
 2026-12-14,La Liga,2026-2027,Athletic Bilbao,59.9,0.0000,0.1918,0.0002
+2026-12-15,La Liga,2026-2027,Athletic Bilbao,59.8,0.0000,0.1846,0.0000
 2026-08-10,La Liga,2026-2027,Atlético Madrid,66.6,0.0246,0.6498,0.0000
 2026-08-11,La Liga,2026-2027,Atlético Madrid,66.6,0.0246,0.6498,0.0000
 2026-08-12,La Liga,2026-2027,Atlético Madrid,66.6,0.0246,0.6498,0.0000
@@ -4723,6 +4742,7 @@ date,league,season,team,proj_pts,title_pct,top4_pct,bottom3_pct
 2026-12-12,La Liga,2026-2027,Atlético Madrid,76.5,0.0012,0.9748,0.0000
 2026-12-13,La Liga,2026-2027,Atlético Madrid,75.1,0.0006,0.9724,0.0000
 2026-12-14,La Liga,2026-2027,Atlético Madrid,75.4,0.0002,0.9618,0.0000
+2026-12-15,La Liga,2026-2027,Atlético Madrid,75.3,0.0002,0.9652,0.0000
 2026-08-10,La Liga,2026-2027,Barcelona,84.8,0.7702,0.9972,0.0000
 2026-08-11,La Liga,2026-2027,Barcelona,84.8,0.7700,0.9972,0.0000
 2026-08-12,La Liga,2026-2027,Barcelona,84.8,0.7700,0.9972,0.0000
@@ -4836,6 +4856,7 @@ date,league,season,team,proj_pts,title_pct,top4_pct,bottom3_pct
 2026-12-12,La Liga,2026-2027,Barcelona,98.7,0.9694,1.0000,0.0000
 2026-12-13,La Liga,2026-2027,Barcelona,99.2,0.9750,1.0000,0.0000
 2026-12-14,La Liga,2026-2027,Barcelona,99.2,0.9630,1.0000,0.0000
+2026-12-15,La Liga,2026-2027,Barcelona,99.2,0.9650,1.0000,0.0000
 2026-08-10,La Liga,2026-2027,Celta Vigo,53.4,0.0006,0.0808,0.0224
 2026-08-11,La Liga,2026-2027,Celta Vigo,53.4,0.0006,0.0808,0.0224
 2026-08-12,La Liga,2026-2027,Celta Vigo,53.4,0.0006,0.0808,0.0224
@@ -4949,6 +4970,7 @@ date,league,season,team,proj_pts,title_pct,top4_pct,bottom3_pct
 2026-12-12,La Liga,2026-2027,Celta Vigo,43.9,0.0000,0.0006,0.0854
 2026-12-13,La Liga,2026-2027,Celta Vigo,44.0,0.0000,0.0012,0.0890
 2026-12-14,La Liga,2026-2027,Celta Vigo,44.1,0.0000,0.0008,0.0754
+2026-12-15,La Liga,2026-2027,Celta Vigo,43.5,0.0000,0.0002,0.0880
 2026-08-10,La Liga,2026-2027,Deportivo Alavés,48.9,0.0002,0.0290,0.0840
 2026-08-11,La Liga,2026-2027,Deportivo Alavés,48.9,0.0002,0.0290,0.0840
 2026-08-12,La Liga,2026-2027,Deportivo Alavés,48.9,0.0002,0.0290,0.0840
@@ -5062,6 +5084,7 @@ date,league,season,team,proj_pts,title_pct,top4_pct,bottom3_pct
 2026-12-12,La Liga,2026-2027,Deportivo Alavés,50.7,0.0000,0.0124,0.0056
 2026-12-13,La Liga,2026-2027,Deportivo Alavés,50.8,0.0000,0.0140,0.0062
 2026-12-14,La Liga,2026-2027,Deportivo Alavés,50.7,0.0000,0.0102,0.0062
+2026-12-15,La Liga,2026-2027,Deportivo Alavés,50.6,0.0000,0.0094,0.0060
 2026-08-10,La Liga,2026-2027,Deportivo de A Coruña,39.0,0.0000,0.0004,0.4662
 2026-08-11,La Liga,2026-2027,Deportivo de A Coruña,39.0,0.0000,0.0004,0.4662
 2026-08-12,La Liga,2026-2027,Deportivo de A Coruña,39.0,0.0000,0.0004,0.4662
@@ -5175,6 +5198,7 @@ date,league,season,team,proj_pts,title_pct,top4_pct,bottom3_pct
 2026-12-12,La Liga,2026-2027,Deportivo de A Coruña,45.4,0.0000,0.0020,0.0564
 2026-12-13,La Liga,2026-2027,Deportivo de A Coruña,45.2,0.0000,0.0014,0.0602
 2026-12-14,La Liga,2026-2027,Deportivo de A Coruña,45.4,0.0000,0.0008,0.0488
+2026-12-15,La Liga,2026-2027,Deportivo de A Coruña,45.5,0.0000,0.0018,0.0456
 2026-08-10,La Liga,2026-2027,Elche,41.9,0.0000,0.0028,0.3138
 2026-08-11,La Liga,2026-2027,Elche,41.9,0.0000,0.0028,0.3138
 2026-08-12,La Liga,2026-2027,Elche,41.9,0.0000,0.0028,0.3138
@@ -5288,6 +5312,7 @@ date,league,season,team,proj_pts,title_pct,top4_pct,bottom3_pct
 2026-12-12,La Liga,2026-2027,Elche,36.5,0.0000,0.0000,0.4742
 2026-12-13,La Liga,2026-2027,Elche,36.6,0.0000,0.0000,0.4880
 2026-12-14,La Liga,2026-2027,Elche,36.7,0.0000,0.0000,0.4548
+2026-12-15,La Liga,2026-2027,Elche,36.9,0.0000,0.0000,0.4440
 2026-08-10,La Liga,2026-2027,Espanyol,41.4,0.0000,0.0030,0.3400
 2026-08-11,La Liga,2026-2027,Espanyol,41.4,0.0000,0.0030,0.3400
 2026-08-12,La Liga,2026-2027,Espanyol,41.4,0.0000,0.0030,0.3400
@@ -5401,6 +5426,7 @@ date,league,season,team,proj_pts,title_pct,top4_pct,bottom3_pct
 2026-12-12,La Liga,2026-2027,Espanyol,42.4,0.0000,0.0002,0.1186
 2026-12-13,La Liga,2026-2027,Espanyol,42.5,0.0000,0.0008,0.1304
 2026-12-14,La Liga,2026-2027,Espanyol,42.5,0.0000,0.0004,0.1130
+2026-12-15,La Liga,2026-2027,Espanyol,42.3,0.0000,0.0000,0.1106
 2026-08-10,La Liga,2026-2027,Getafe,41.9,0.0000,0.0014,0.2946
 2026-08-11,La Liga,2026-2027,Getafe,41.9,0.0000,0.0014,0.2946
 2026-08-12,La Liga,2026-2027,Getafe,41.9,0.0000,0.0014,0.2946
@@ -5514,6 +5540,7 @@ date,league,season,team,proj_pts,title_pct,top4_pct,bottom3_pct
 2026-12-12,La Liga,2026-2027,Getafe,33.5,0.0000,0.0000,0.7240
 2026-12-13,La Liga,2026-2027,Getafe,33.9,0.0000,0.0000,0.7074
 2026-12-14,La Liga,2026-2027,Getafe,32.3,0.0000,0.0000,0.7876
+2026-12-15,La Liga,2026-2027,Getafe,32.3,0.0000,0.0000,0.7934
 2026-08-10,La Liga,2026-2027,Levante,48.6,0.0000,0.0298,0.0892
 2026-08-11,La Liga,2026-2027,Levante,48.6,0.0000,0.0298,0.0892
 2026-08-12,La Liga,2026-2027,Levante,48.6,0.0000,0.0298,0.0892
@@ -5627,6 +5654,7 @@ date,league,season,team,proj_pts,title_pct,top4_pct,bottom3_pct
 2026-12-12,La Liga,2026-2027,Levante,39.2,0.0000,0.0002,0.3030
 2026-12-13,La Liga,2026-2027,Levante,39.3,0.0000,0.0000,0.3028
 2026-12-14,La Liga,2026-2027,Levante,39.2,0.0000,0.0000,0.2838
+2026-12-15,La Liga,2026-2027,Levante,39.3,0.0000,0.0000,0.2790
 2026-08-10,La Liga,2026-2027,Málaga,39.2,0.0000,0.0010,0.4442
 2026-08-11,La Liga,2026-2027,Málaga,39.2,0.0000,0.0010,0.4442
 2026-08-12,La Liga,2026-2027,Málaga,39.2,0.0000,0.0010,0.4442
@@ -5740,6 +5768,7 @@ date,league,season,team,proj_pts,title_pct,top4_pct,bottom3_pct
 2026-12-12,La Liga,2026-2027,Málaga,20.7,0.0000,0.0000,0.9962
 2026-12-13,La Liga,2026-2027,Málaga,19.6,0.0000,0.0000,0.9990
 2026-12-14,La Liga,2026-2027,Málaga,19.5,0.0000,0.0000,0.9992
+2026-12-15,La Liga,2026-2027,Málaga,19.6,0.0000,0.0000,0.9972
 2026-08-10,La Liga,2026-2027,Osasuna,50.7,0.0004,0.0442,0.0468
 2026-08-11,La Liga,2026-2027,Osasuna,50.7,0.0004,0.0442,0.0468
 2026-08-12,La Liga,2026-2027,Osasuna,50.7,0.0004,0.0442,0.0468
@@ -5853,6 +5882,7 @@ date,league,season,team,proj_pts,title_pct,top4_pct,bottom3_pct
 2026-12-12,La Liga,2026-2027,Osasuna,46.3,0.0000,0.0016,0.0394
 2026-12-13,La Liga,2026-2027,Osasuna,46.4,0.0000,0.0016,0.0446
 2026-12-14,La Liga,2026-2027,Osasuna,44.6,0.0000,0.0004,0.0746
+2026-12-15,La Liga,2026-2027,Osasuna,44.6,0.0000,0.0008,0.0738
 2026-08-10,La Liga,2026-2027,Racing de Santander,39.1,0.0000,0.0006,0.4646
 2026-08-11,La Liga,2026-2027,Racing de Santander,39.1,0.0000,0.0006,0.4646
 2026-08-12,La Liga,2026-2027,Racing de Santander,39.1,0.0000,0.0006,0.4646
@@ -5966,6 +5996,7 @@ date,league,season,team,proj_pts,title_pct,top4_pct,bottom3_pct
 2026-12-12,La Liga,2026-2027,Racing de Santander,44.1,0.0000,0.0008,0.1008
 2026-12-13,La Liga,2026-2027,Racing de Santander,44.5,0.0000,0.0008,0.0846
 2026-12-14,La Liga,2026-2027,Racing de Santander,44.8,0.0000,0.0008,0.0702
+2026-12-15,La Liga,2026-2027,Racing de Santander,44.7,0.0000,0.0006,0.0776
 2026-08-10,La Liga,2026-2027,Rayo Vallecano,54.7,0.0004,0.1062,0.0162
 2026-08-11,La Liga,2026-2027,Rayo Vallecano,54.7,0.0004,0.1062,0.0162
 2026-08-12,La Liga,2026-2027,Rayo Vallecano,54.7,0.0004,0.1062,0.0162
@@ -6079,6 +6110,7 @@ date,league,season,team,proj_pts,title_pct,top4_pct,bottom3_pct
 2026-12-12,La Liga,2026-2027,Rayo Vallecano,49.5,0.0000,0.0070,0.0142
 2026-12-13,La Liga,2026-2027,Rayo Vallecano,49.7,0.0000,0.0052,0.0136
 2026-12-14,La Liga,2026-2027,Rayo Vallecano,47.3,0.0000,0.0020,0.0292
+2026-12-15,La Liga,2026-2027,Rayo Vallecano,47.4,0.0000,0.0026,0.0298
 2026-08-10,La Liga,2026-2027,Real Betis,60.2,0.0030,0.3106,0.0028
 2026-08-11,La Liga,2026-2027,Real Betis,60.2,0.0030,0.3106,0.0028
 2026-08-12,La Liga,2026-2027,Real Betis,60.2,0.0030,0.3106,0.0028
@@ -6192,6 +6224,7 @@ date,league,season,team,proj_pts,title_pct,top4_pct,bottom3_pct
 2026-12-12,La Liga,2026-2027,Real Betis,65.7,0.0000,0.5498,0.0000
 2026-12-13,La Liga,2026-2027,Real Betis,64.3,0.0000,0.4918,0.0000
 2026-12-14,La Liga,2026-2027,Real Betis,64.5,0.0000,0.4342,0.0000
+2026-12-15,La Liga,2026-2027,Real Betis,64.6,0.0000,0.4572,0.0000
 2026-08-10,La Liga,2026-2027,Real Madrid,76.2,0.1836,0.9492,0.0000
 2026-08-11,La Liga,2026-2027,Real Madrid,76.2,0.1838,0.9492,0.0000
 2026-08-12,La Liga,2026-2027,Real Madrid,76.2,0.1838,0.9492,0.0000
@@ -6305,6 +6338,7 @@ date,league,season,team,proj_pts,title_pct,top4_pct,bottom3_pct
 2026-12-12,La Liga,2026-2027,Real Madrid,85.4,0.0294,0.9998,0.0000
 2026-12-13,La Liga,2026-2027,Real Madrid,85.3,0.0244,0.9996,0.0000
 2026-12-14,La Liga,2026-2027,Real Madrid,86.8,0.0368,1.0000,0.0000
+2026-12-15,La Liga,2026-2027,Real Madrid,86.9,0.0348,1.0000,0.0000
 2026-08-10,La Liga,2026-2027,Real Sociedad,49.9,0.0000,0.0358,0.0604
 2026-08-11,La Liga,2026-2027,Real Sociedad,49.9,0.0000,0.0358,0.0604
 2026-08-12,La Liga,2026-2027,Real Sociedad,49.9,0.0000,0.0358,0.0604
@@ -6418,6 +6452,7 @@ date,league,season,team,proj_pts,title_pct,top4_pct,bottom3_pct
 2026-12-12,La Liga,2026-2027,Real Sociedad,51.1,0.0000,0.0116,0.0084
 2026-12-13,La Liga,2026-2027,Real Sociedad,50.5,0.0000,0.0094,0.0078
 2026-12-14,La Liga,2026-2027,Real Sociedad,52.9,0.0000,0.0188,0.0020
+2026-12-15,La Liga,2026-2027,Real Sociedad,52.8,0.0000,0.0148,0.0040
 2026-08-10,La Liga,2026-2027,Sevilla,42.1,0.0000,0.0032,0.2876
 2026-08-11,La Liga,2026-2027,Sevilla,42.1,0.0000,0.0032,0.2876
 2026-08-12,La Liga,2026-2027,Sevilla,42.1,0.0000,0.0032,0.2876
@@ -6531,6 +6566,7 @@ date,league,season,team,proj_pts,title_pct,top4_pct,bottom3_pct
 2026-12-12,La Liga,2026-2027,Sevilla,54.3,0.0000,0.0344,0.0014
 2026-12-13,La Liga,2026-2027,Sevilla,54.0,0.0000,0.0346,0.0016
 2026-12-14,La Liga,2026-2027,Sevilla,54.3,0.0000,0.0324,0.0016
+2026-12-15,La Liga,2026-2027,Sevilla,54.1,0.0000,0.0358,0.0012
 2026-08-10,La Liga,2026-2027,Valencia,50.4,0.0002,0.0398,0.0554
 2026-08-11,La Liga,2026-2027,Valencia,50.4,0.0002,0.0398,0.0554
 2026-08-12,La Liga,2026-2027,Valencia,50.4,0.0002,0.0398,0.0554
@@ -6644,6 +6680,7 @@ date,league,season,team,proj_pts,title_pct,top4_pct,bottom3_pct
 2026-12-12,La Liga,2026-2027,Valencia,44.8,0.0000,0.0002,0.0720
 2026-12-13,La Liga,2026-2027,Valencia,45.2,0.0000,0.0004,0.0648
 2026-12-14,La Liga,2026-2027,Valencia,45.3,0.0000,0.0004,0.0534
+2026-12-15,La Liga,2026-2027,Valencia,45.4,0.0000,0.0008,0.0498
 2026-08-10,La Liga,2026-2027,Villarreal,64.4,0.0156,0.5422,0.0000
 2026-08-11,La Liga,2026-2027,Villarreal,64.4,0.0156,0.5422,0.0000
 2026-08-12,La Liga,2026-2027,Villarreal,64.4,0.0156,0.5422,0.0000
@@ -6757,6 +6794,7 @@ date,league,season,team,proj_pts,title_pct,top4_pct,bottom3_pct
 2026-12-12,La Liga,2026-2027,Villarreal,62.3,0.0000,0.3156,0.0000
 2026-12-13,La Liga,2026-2027,Villarreal,62.4,0.0000,0.3778,0.0000
 2026-12-14,La Liga,2026-2027,Villarreal,62.5,0.0000,0.3452,0.0000
+2026-12-15,La Liga,2026-2027,Villarreal,62.3,0.0000,0.3262,0.0000
 2026-08-10,Ligue 1,2026-2027,Angers,28.0,0.0000,0.0000,0.7704
 2026-08-11,Ligue 1,2026-2027,Angers,28.0,0.0000,0.0000,0.7704
 2026-08-12,Ligue 1,2026-2027,Angers,28.0,0.0000,0.0000,0.7704
@@ -6870,6 +6908,7 @@ date,league,season,team,proj_pts,title_pct,top4_pct,bottom3_pct
 2026-12-12,Ligue 1,2026-2027,Angers,23.4,0.0000,0.0000,0.9546
 2026-12-13,Ligue 1,2026-2027,Angers,25.8,0.0000,0.0000,0.9310
 2026-12-14,Ligue 1,2026-2027,Angers,25.9,0.0000,0.0000,0.9300
+2026-12-15,Ligue 1,2026-2027,Angers,25.9,0.0000,0.0000,0.9300
 2026-08-10,Ligue 1,2026-2027,Auxerre,39.8,0.0000,0.0044,0.1286
 2026-08-11,Ligue 1,2026-2027,Auxerre,39.8,0.0000,0.0044,0.1286
 2026-08-12,Ligue 1,2026-2027,Auxerre,39.8,0.0000,0.0044,0.1286
@@ -6983,6 +7022,7 @@ date,league,season,team,proj_pts,title_pct,top4_pct,bottom3_pct
 2026-12-12,Ligue 1,2026-2027,Auxerre,33.3,0.0000,0.0002,0.3890
 2026-12-13,Ligue 1,2026-2027,Auxerre,33.3,0.0000,0.0000,0.4896
 2026-12-14,Ligue 1,2026-2027,Auxerre,33.1,0.0000,0.0002,0.5016
+2026-12-15,Ligue 1,2026-2027,Auxerre,33.1,0.0000,0.0002,0.5016
 2026-08-10,Ligue 1,2026-2027,Brest,38.9,0.0000,0.0018,0.1668
 2026-08-11,Ligue 1,2026-2027,Brest,38.9,0.0000,0.0018,0.1668
 2026-08-12,Ligue 1,2026-2027,Brest,38.9,0.0000,0.0018,0.1668
@@ -7096,6 +7136,7 @@ date,league,season,team,proj_pts,title_pct,top4_pct,bottom3_pct
 2026-12-12,Ligue 1,2026-2027,Brest,49.5,0.0000,0.1134,0.0010
 2026-12-13,Ligue 1,2026-2027,Brest,47.3,0.0000,0.0654,0.0048
 2026-12-14,Ligue 1,2026-2027,Brest,47.3,0.0000,0.0632,0.0046
+2026-12-15,Ligue 1,2026-2027,Brest,47.3,0.0000,0.0632,0.0046
 2026-08-10,Ligue 1,2026-2027,Le Havre,34.0,0.0000,0.0006,0.4028
 2026-08-11,Ligue 1,2026-2027,Le Havre,34.0,0.0000,0.0006,0.4028
 2026-08-12,Ligue 1,2026-2027,Le Havre,34.0,0.0000,0.0006,0.4028
@@ -7209,6 +7250,7 @@ date,league,season,team,proj_pts,title_pct,top4_pct,bottom3_pct
 2026-12-12,Ligue 1,2026-2027,Le Havre,23.6,0.0000,0.0000,0.9390
 2026-12-13,Ligue 1,2026-2027,Le Havre,25.9,0.0000,0.0000,0.9088
 2026-12-14,Ligue 1,2026-2027,Le Havre,25.9,0.0000,0.0000,0.9102
+2026-12-15,Ligue 1,2026-2027,Le Havre,25.9,0.0000,0.0000,0.9102
 2026-08-10,Ligue 1,2026-2027,Le Mans,34.7,0.0000,0.0010,0.3632
 2026-08-11,Ligue 1,2026-2027,Le Mans,34.7,0.0000,0.0010,0.3632
 2026-08-12,Ligue 1,2026-2027,Le Mans,34.7,0.0000,0.0010,0.3632
@@ -7322,6 +7364,7 @@ date,league,season,team,proj_pts,title_pct,top4_pct,bottom3_pct
 2026-12-12,Ligue 1,2026-2027,Le Mans,41.2,0.0000,0.0054,0.0506
 2026-12-13,Ligue 1,2026-2027,Le Mans,38.7,0.0000,0.0016,0.1392
 2026-12-14,Ligue 1,2026-2027,Le Mans,38.7,0.0000,0.0018,0.1410
+2026-12-15,Ligue 1,2026-2027,Le Mans,38.7,0.0000,0.0018,0.1410
 2026-08-10,Ligue 1,2026-2027,Lens,66.9,0.1242,0.8720,0.0000
 2026-08-11,Ligue 1,2026-2027,Lens,66.9,0.1242,0.8720,0.0000
 2026-08-12,Ligue 1,2026-2027,Lens,66.9,0.1242,0.8720,0.0000
@@ -7435,6 +7478,7 @@ date,league,season,team,proj_pts,title_pct,top4_pct,bottom3_pct
 2026-12-12,Ligue 1,2026-2027,Lens,53.3,0.0000,0.2872,0.0002
 2026-12-13,Ligue 1,2026-2027,Lens,54.8,0.0004,0.4064,0.0000
 2026-12-14,Ligue 1,2026-2027,Lens,54.6,0.0002,0.3914,0.0000
+2026-12-15,Ligue 1,2026-2027,Lens,54.6,0.0002,0.3914,0.0000
 2026-08-10,Ligue 1,2026-2027,Lille,59.5,0.0210,0.5296,0.0000
 2026-08-11,Ligue 1,2026-2027,Lille,59.5,0.0210,0.5296,0.0000
 2026-08-12,Ligue 1,2026-2027,Lille,59.5,0.0210,0.5296,0.0000
@@ -7548,6 +7592,7 @@ date,league,season,team,proj_pts,title_pct,top4_pct,bottom3_pct
 2026-12-12,Ligue 1,2026-2027,Lille,54.7,0.0002,0.3510,0.0000
 2026-12-13,Ligue 1,2026-2027,Lille,52.7,0.0000,0.2550,0.0008
 2026-12-14,Ligue 1,2026-2027,Lille,52.5,0.0000,0.2440,0.0004
+2026-12-15,Ligue 1,2026-2027,Lille,52.5,0.0000,0.2440,0.0004
 2026-08-10,Ligue 1,2026-2027,Lorient,42.7,0.0000,0.0132,0.0692
 2026-08-11,Ligue 1,2026-2027,Lorient,42.7,0.0000,0.0132,0.0692
 2026-08-12,Ligue 1,2026-2027,Lorient,42.7,0.0000,0.0132,0.0692
@@ -7661,6 +7706,7 @@ date,league,season,team,proj_pts,title_pct,top4_pct,bottom3_pct
 2026-12-12,Ligue 1,2026-2027,Lorient,44.7,0.0000,0.0220,0.0106
 2026-12-13,Ligue 1,2026-2027,Lorient,47.1,0.0000,0.0548,0.0060
 2026-12-14,Ligue 1,2026-2027,Lorient,47.1,0.0000,0.0502,0.0038
+2026-12-15,Ligue 1,2026-2027,Lorient,47.1,0.0000,0.0502,0.0038
 2026-08-10,Ligue 1,2026-2027,Lyon,54.3,0.0046,0.2686,0.0026
 2026-08-11,Ligue 1,2026-2027,Lyon,54.3,0.0046,0.2686,0.0026
 2026-08-12,Ligue 1,2026-2027,Lyon,54.3,0.0046,0.2686,0.0026
@@ -7774,6 +7820,7 @@ date,league,season,team,proj_pts,title_pct,top4_pct,bottom3_pct
 2026-12-12,Ligue 1,2026-2027,Lyon,56.3,0.0002,0.4706,0.0000
 2026-12-13,Ligue 1,2026-2027,Lyon,56.1,0.0012,0.4814,0.0000
 2026-12-14,Ligue 1,2026-2027,Lyon,54.2,0.0002,0.3402,0.0002
+2026-12-15,Ligue 1,2026-2027,Lyon,54.2,0.0002,0.3402,0.0002
 2026-08-10,Ligue 1,2026-2027,Marseille,59.4,0.0188,0.5290,0.0002
 2026-08-11,Ligue 1,2026-2027,Marseille,59.4,0.0188,0.5290,0.0002
 2026-08-12,Ligue 1,2026-2027,Marseille,59.4,0.0188,0.5290,0.0002
@@ -7887,6 +7934,7 @@ date,league,season,team,proj_pts,title_pct,top4_pct,bottom3_pct
 2026-12-12,Ligue 1,2026-2027,Marseille,56.4,0.0020,0.4722,0.0000
 2026-12-13,Ligue 1,2026-2027,Marseille,56.2,0.0002,0.4868,0.0000
 2026-12-14,Ligue 1,2026-2027,Marseille,58.3,0.0008,0.6476,0.0000
+2026-12-15,Ligue 1,2026-2027,Marseille,58.3,0.0008,0.6476,0.0000
 2026-08-10,Ligue 1,2026-2027,Monaco,57.0,0.0114,0.4068,0.0006
 2026-08-11,Ligue 1,2026-2027,Monaco,57.0,0.0114,0.4068,0.0006
 2026-08-12,Ligue 1,2026-2027,Monaco,57.0,0.0114,0.4068,0.0006
@@ -8000,6 +8048,7 @@ date,league,season,team,proj_pts,title_pct,top4_pct,bottom3_pct
 2026-12-12,Ligue 1,2026-2027,Monaco,58.3,0.0014,0.5976,0.0000
 2026-12-13,Ligue 1,2026-2027,Monaco,56.2,0.0008,0.4832,0.0002
 2026-12-14,Ligue 1,2026-2027,Monaco,56.1,0.0002,0.4868,0.0002
+2026-12-15,Ligue 1,2026-2027,Monaco,56.1,0.0002,0.4868,0.0002
 2026-08-10,Ligue 1,2026-2027,Nice,43.8,0.0002,0.0200,0.0504
 2026-08-11,Ligue 1,2026-2027,Nice,43.8,0.0002,0.0200,0.0504
 2026-08-12,Ligue 1,2026-2027,Nice,43.8,0.0002,0.0200,0.0504
@@ -8113,6 +8162,7 @@ date,league,season,team,proj_pts,title_pct,top4_pct,bottom3_pct
 2026-12-12,Ligue 1,2026-2027,Nice,47.6,0.0000,0.0628,0.0034
 2026-12-13,Ligue 1,2026-2027,Nice,46.3,0.0000,0.0434,0.0074
 2026-12-14,Ligue 1,2026-2027,Nice,46.2,0.0000,0.0350,0.0054
+2026-12-15,Ligue 1,2026-2027,Nice,46.2,0.0000,0.0350,0.0054
 2026-08-10,Ligue 1,2026-2027,Paris FC,47.6,0.0000,0.0642,0.0158
 2026-08-11,Ligue 1,2026-2027,Paris FC,47.6,0.0000,0.0642,0.0158
 2026-08-12,Ligue 1,2026-2027,Paris FC,47.6,0.0000,0.0642,0.0158
@@ -8226,6 +8276,7 @@ date,league,season,team,proj_pts,title_pct,top4_pct,bottom3_pct
 2026-12-12,Ligue 1,2026-2027,Paris FC,56.4,0.0012,0.4664,0.0000
 2026-12-13,Ligue 1,2026-2027,Paris FC,56.3,0.0004,0.5004,0.0000
 2026-12-14,Ligue 1,2026-2027,Paris FC,56.3,0.0004,0.5040,0.0000
+2026-12-15,Ligue 1,2026-2027,Paris FC,56.3,0.0004,0.5040,0.0000
 2026-08-10,Ligue 1,2026-2027,Paris Saint-Germain,77.4,0.8170,0.9972,0.0000
 2026-08-11,Ligue 1,2026-2027,Paris Saint-Germain,77.4,0.8170,0.9972,0.0000
 2026-08-12,Ligue 1,2026-2027,Paris Saint-Germain,77.4,0.8170,0.9972,0.0000
@@ -8339,6 +8390,7 @@ date,league,season,team,proj_pts,title_pct,top4_pct,bottom3_pct
 2026-12-12,Ligue 1,2026-2027,Paris Saint-Germain,81.0,0.9950,1.0000,0.0000
 2026-12-13,Ligue 1,2026-2027,Paris Saint-Germain,81.0,0.9970,1.0000,0.0000
 2026-12-14,Ligue 1,2026-2027,Paris Saint-Germain,81.1,0.9982,1.0000,0.0000
+2026-12-15,Ligue 1,2026-2027,Paris Saint-Germain,81.1,0.9982,1.0000,0.0000
 2026-08-10,Ligue 1,2026-2027,Rennes,48.4,0.0006,0.0776,0.0186
 2026-08-11,Ligue 1,2026-2027,Rennes,48.4,0.0006,0.0776,0.0186
 2026-08-12,Ligue 1,2026-2027,Rennes,48.4,0.0006,0.0776,0.0186
@@ -8452,6 +8504,7 @@ date,league,season,team,proj_pts,title_pct,top4_pct,bottom3_pct
 2026-12-12,Ligue 1,2026-2027,Rennes,49.0,0.0000,0.0946,0.0028
 2026-12-13,Ligue 1,2026-2027,Rennes,51.1,0.0000,0.1666,0.0010
 2026-12-14,Ligue 1,2026-2027,Rennes,51.3,0.0000,0.1756,0.0010
+2026-12-15,Ligue 1,2026-2027,Rennes,51.3,0.0000,0.1756,0.0010
 2026-08-10,Ligue 1,2026-2027,Strasbourg,50.8,0.0022,0.1308,0.0068
 2026-08-11,Ligue 1,2026-2027,Strasbourg,50.8,0.0022,0.1308,0.0068
 2026-08-12,Ligue 1,2026-2027,Strasbourg,50.8,0.0022,0.1308,0.0068
@@ -8565,6 +8618,7 @@ date,league,season,team,proj_pts,title_pct,top4_pct,bottom3_pct
 2026-12-12,Ligue 1,2026-2027,Strasbourg,42.7,0.0000,0.0104,0.0282
 2026-12-13,Ligue 1,2026-2027,Strasbourg,40.7,0.0000,0.0036,0.0698
 2026-12-14,Ligue 1,2026-2027,Strasbourg,40.7,0.0000,0.0034,0.0686
+2026-12-15,Ligue 1,2026-2027,Strasbourg,40.7,0.0000,0.0034,0.0686
 2026-08-10,Ligue 1,2026-2027,Toulouse,48.9,0.0000,0.0832,0.0124
 2026-08-11,Ligue 1,2026-2027,Toulouse,48.9,0.0000,0.0832,0.0124
 2026-08-12,Ligue 1,2026-2027,Toulouse,48.9,0.0000,0.0832,0.0124
@@ -8678,6 +8732,7 @@ date,league,season,team,proj_pts,title_pct,top4_pct,bottom3_pct
 2026-12-12,Ligue 1,2026-2027,Toulouse,46.8,0.0000,0.0462,0.0030
 2026-12-13,Ligue 1,2026-2027,Toulouse,46.8,0.0000,0.0512,0.0078
 2026-12-14,Ligue 1,2026-2027,Toulouse,46.9,0.0000,0.0564,0.0066
+2026-12-15,Ligue 1,2026-2027,Toulouse,46.9,0.0000,0.0564,0.0066
 2026-08-10,Ligue 1,2026-2027,Troyes,17.7,0.0000,0.0000,0.9916
 2026-08-11,Ligue 1,2026-2027,Troyes,17.7,0.0000,0.0000,0.9916
 2026-08-12,Ligue 1,2026-2027,Troyes,17.7,0.0000,0.0000,0.9916
@@ -8791,6 +8846,7 @@ date,league,season,team,proj_pts,title_pct,top4_pct,bottom3_pct
 2026-12-12,Ligue 1,2026-2027,Troyes,30.7,0.0000,0.0000,0.6176
 2026-12-13,Ligue 1,2026-2027,Troyes,33.9,0.0000,0.0002,0.4336
 2026-12-14,Ligue 1,2026-2027,Troyes,34.0,0.0000,0.0002,0.4264
+2026-12-15,Ligue 1,2026-2027,Troyes,34.0,0.0000,0.0002,0.4264
 2026-08-10,Premier League,2026-2027,Arsenal,80.9,0.6134,0.9864,0.0000
 2026-08-11,Premier League,2026-2027,Arsenal,80.9,0.6134,0.9864,0.0000
 2026-08-12,Premier League,2026-2027,Arsenal,80.9,0.6134,0.9864,0.0000
@@ -8904,6 +8960,7 @@ date,league,season,team,proj_pts,title_pct,top4_pct,bottom3_pct
 2026-12-12,Premier League,2026-2027,Arsenal,80.8,0.8076,0.9952,0.0000
 2026-12-13,Premier League,2026-2027,Arsenal,82.5,0.8418,0.9980,0.0000
 2026-12-14,Premier League,2026-2027,Arsenal,82.5,0.8390,0.9974,0.0000
+2026-12-15,Premier League,2026-2027,Arsenal,82.5,0.8404,0.9980,0.0000
 2026-08-10,Premier League,2026-2027,Aston Villa,56.3,0.0018,0.1422,0.0124
 2026-08-11,Premier League,2026-2027,Aston Villa,56.3,0.0018,0.1422,0.0124
 2026-08-12,Premier League,2026-2027,Aston Villa,56.3,0.0018,0.1422,0.0124
@@ -9017,6 +9074,7 @@ date,league,season,team,proj_pts,title_pct,top4_pct,bottom3_pct
 2026-12-12,Premier League,2026-2027,Aston Villa,51.6,0.0000,0.0192,0.0074
 2026-12-13,Premier League,2026-2027,Aston Villa,54.1,0.0002,0.0414,0.0036
 2026-12-14,Premier League,2026-2027,Aston Villa,55.1,0.0002,0.0592,0.0006
+2026-12-15,Premier League,2026-2027,Aston Villa,55.0,0.0000,0.0560,0.0012
 2026-08-10,Premier League,2026-2027,Bournemouth,58.7,0.0062,0.2224,0.0042
 2026-08-11,Premier League,2026-2027,Bournemouth,58.7,0.0062,0.2224,0.0042
 2026-08-12,Premier League,2026-2027,Bournemouth,58.7,0.0062,0.2224,0.0042
@@ -9130,6 +9188,7 @@ date,league,season,team,proj_pts,title_pct,top4_pct,bottom3_pct
 2026-12-12,Premier League,2026-2027,Bournemouth,60.9,0.0068,0.2514,0.0002
 2026-12-13,Premier League,2026-2027,Bournemouth,59.1,0.0008,0.1622,0.0000
 2026-12-14,Premier League,2026-2027,Bournemouth,59.2,0.0018,0.1658,0.0004
+2026-12-15,Premier League,2026-2027,Bournemouth,59.2,0.0006,0.1706,0.0000
 2026-08-10,Premier League,2026-2027,Brentford,54.2,0.0008,0.0862,0.0190
 2026-08-11,Premier League,2026-2027,Brentford,54.2,0.0008,0.0862,0.0190
 2026-08-12,Premier League,2026-2027,Brentford,54.2,0.0008,0.0862,0.0190
@@ -9243,6 +9302,7 @@ date,league,season,team,proj_pts,title_pct,top4_pct,bottom3_pct
 2026-12-12,Premier League,2026-2027,Brentford,62.2,0.0078,0.3338,0.0000
 2026-12-13,Premier League,2026-2027,Brentford,62.3,0.0042,0.3540,0.0000
 2026-12-14,Premier League,2026-2027,Brentford,62.3,0.0064,0.3368,0.0000
+2026-12-15,Premier League,2026-2027,Brentford,62.2,0.0046,0.3372,0.0000
 2026-08-10,Premier League,2026-2027,Brighton and Hove Albion,57.3,0.0022,0.1772,0.0066
 2026-08-11,Premier League,2026-2027,Brighton and Hove Albion,57.3,0.0022,0.1772,0.0066
 2026-08-12,Premier League,2026-2027,Brighton and Hove Albion,57.3,0.0022,0.1772,0.0066
@@ -9356,6 +9416,7 @@ date,league,season,team,proj_pts,title_pct,top4_pct,bottom3_pct
 2026-12-12,Premier League,2026-2027,Brighton and Hove Albion,64.6,0.0202,0.5172,0.0000
 2026-12-13,Premier League,2026-2027,Brighton and Hove Albion,65.9,0.0178,0.5938,0.0000
 2026-12-14,Premier League,2026-2027,Brighton and Hove Albion,65.9,0.0164,0.5954,0.0000
+2026-12-15,Premier League,2026-2027,Brighton and Hove Albion,65.8,0.0194,0.5824,0.0000
 2026-08-10,Premier League,2026-2027,Chelsea,56.7,0.0022,0.1538,0.0066
 2026-08-11,Premier League,2026-2027,Chelsea,56.7,0.0022,0.1538,0.0066
 2026-08-12,Premier League,2026-2027,Chelsea,56.7,0.0022,0.1538,0.0066
@@ -9469,6 +9530,7 @@ date,league,season,team,proj_pts,title_pct,top4_pct,bottom3_pct
 2026-12-12,Premier League,2026-2027,Chelsea,59.6,0.0022,0.1796,0.0000
 2026-12-13,Premier League,2026-2027,Chelsea,57.5,0.0002,0.1202,0.0004
 2026-12-14,Premier League,2026-2027,Chelsea,57.6,0.0008,0.1114,0.0004
+2026-12-15,Premier League,2026-2027,Chelsea,57.5,0.0000,0.1070,0.0004
 2026-08-10,Premier League,2026-2027,Coventry City,37.5,0.0000,0.0006,0.5296
 2026-08-11,Premier League,2026-2027,Coventry City,37.5,0.0000,0.0006,0.5296
 2026-08-12,Premier League,2026-2027,Coventry City,37.5,0.0000,0.0006,0.5296
@@ -9582,6 +9644,7 @@ date,league,season,team,proj_pts,title_pct,top4_pct,bottom3_pct
 2026-12-12,Premier League,2026-2027,Coventry City,37.3,0.0000,0.0000,0.4588
 2026-12-13,Premier League,2026-2027,Coventry City,34.7,0.0000,0.0000,0.6236
 2026-12-14,Premier League,2026-2027,Coventry City,33.0,0.0000,0.0000,0.7344
+2026-12-15,Premier League,2026-2027,Coventry City,32.9,0.0000,0.0000,0.7418
 2026-08-10,Premier League,2026-2027,Crystal Palace,49.7,0.0002,0.0316,0.0624
 2026-08-11,Premier League,2026-2027,Crystal Palace,49.7,0.0002,0.0316,0.0624
 2026-08-12,Premier League,2026-2027,Crystal Palace,49.7,0.0002,0.0316,0.0624
@@ -9695,6 +9758,7 @@ date,league,season,team,proj_pts,title_pct,top4_pct,bottom3_pct
 2026-12-12,Premier League,2026-2027,Crystal Palace,34.1,0.0000,0.0000,0.6668
 2026-12-13,Premier League,2026-2027,Crystal Palace,34.1,0.0000,0.0000,0.6254
 2026-12-14,Premier League,2026-2027,Crystal Palace,36.3,0.0000,0.0000,0.4870
+2026-12-15,Premier League,2026-2027,Crystal Palace,36.2,0.0000,0.0000,0.4846
 2026-08-10,Premier League,2026-2027,Everton,46.2,0.0000,0.0106,0.1318
 2026-08-11,Premier League,2026-2027,Everton,46.2,0.0000,0.0106,0.1320
 2026-08-12,Premier League,2026-2027,Everton,46.2,0.0000,0.0106,0.1320
@@ -9808,6 +9872,7 @@ date,league,season,team,proj_pts,title_pct,top4_pct,bottom3_pct
 2026-12-12,Premier League,2026-2027,Everton,45.3,0.0000,0.0020,0.0604
 2026-12-13,Premier League,2026-2027,Everton,44.2,0.0000,0.0012,0.0758
 2026-12-14,Premier League,2026-2027,Everton,44.4,0.0000,0.0008,0.0696
+2026-12-15,Premier League,2026-2027,Everton,44.5,0.0000,0.0006,0.0642
 2026-08-10,Premier League,2026-2027,Fulham,47.2,0.0000,0.0162,0.1054
 2026-08-11,Premier League,2026-2027,Fulham,47.2,0.0000,0.0162,0.1054
 2026-08-12,Premier League,2026-2027,Fulham,47.2,0.0000,0.0162,0.1054
@@ -9921,6 +9986,7 @@ date,league,season,team,proj_pts,title_pct,top4_pct,bottom3_pct
 2026-12-12,Premier League,2026-2027,Fulham,40.5,0.0000,0.0002,0.2102
 2026-12-13,Premier League,2026-2027,Fulham,40.9,0.0000,0.0002,0.1726
 2026-12-14,Premier League,2026-2027,Fulham,40.6,0.0000,0.0000,0.1850
+2026-12-15,Premier League,2026-2027,Fulham,40.5,0.0000,0.0002,0.1854
 2026-08-10,Premier League,2026-2027,Hull City,37.3,0.0000,0.0004,0.5410
 2026-08-11,Premier League,2026-2027,Hull City,37.3,0.0000,0.0004,0.5410
 2026-08-12,Premier League,2026-2027,Hull City,37.3,0.0000,0.0004,0.5410
@@ -10034,6 +10100,7 @@ date,league,season,team,proj_pts,title_pct,top4_pct,bottom3_pct
 2026-12-12,Premier League,2026-2027,Hull City,50.7,0.0000,0.0172,0.0082
 2026-12-13,Premier League,2026-2027,Hull City,50.8,0.0000,0.0162,0.0064
 2026-12-14,Premier League,2026-2027,Hull City,50.9,0.0000,0.0146,0.0060
+2026-12-15,Premier League,2026-2027,Hull City,54.2,0.0000,0.0420,0.0010
 2026-08-10,Premier League,2026-2027,Ipswich Town,24.8,0.0000,0.0000,0.9708
 2026-08-11,Premier League,2026-2027,Ipswich Town,24.8,0.0000,0.0000,0.9708
 2026-08-12,Premier League,2026-2027,Ipswich Town,24.8,0.0000,0.0000,0.9708
@@ -10147,6 +10214,7 @@ date,league,season,team,proj_pts,title_pct,top4_pct,bottom3_pct
 2026-12-12,Premier League,2026-2027,Ipswich Town,27.2,0.0000,0.0000,0.9640
 2026-12-13,Premier League,2026-2027,Ipswich Town,27.3,0.0000,0.0000,0.9500
 2026-12-14,Premier League,2026-2027,Ipswich Town,27.3,0.0000,0.0000,0.9520
+2026-12-15,Premier League,2026-2027,Ipswich Town,27.3,0.0000,0.0000,0.9454
 2026-08-10,Premier League,2026-2027,Leeds United,50.8,0.0004,0.0396,0.0404
 2026-08-11,Premier League,2026-2027,Leeds United,50.8,0.0004,0.0396,0.0404
 2026-08-12,Premier League,2026-2027,Leeds United,50.8,0.0004,0.0396,0.0404
@@ -10260,6 +10328,7 @@ date,league,season,team,proj_pts,title_pct,top4_pct,bottom3_pct
 2026-12-12,Premier League,2026-2027,Leeds United,58.1,0.0016,0.1372,0.0002
 2026-12-13,Premier League,2026-2027,Leeds United,58.0,0.0014,0.1272,0.0002
 2026-12-14,Premier League,2026-2027,Leeds United,58.0,0.0008,0.1312,0.0004
+2026-12-15,Premier League,2026-2027,Leeds United,57.9,0.0006,0.1278,0.0000
 2026-08-10,Premier League,2026-2027,Liverpool,66.9,0.0448,0.6316,0.0000
 2026-08-11,Premier League,2026-2027,Liverpool,66.9,0.0448,0.6316,0.0000
 2026-08-12,Premier League,2026-2027,Liverpool,66.9,0.0448,0.6316,0.0000
@@ -10373,6 +10442,7 @@ date,league,season,team,proj_pts,title_pct,top4_pct,bottom3_pct
 2026-12-12,Premier League,2026-2027,Liverpool,66.9,0.0324,0.6372,0.0000
 2026-12-13,Premier League,2026-2027,Liverpool,66.7,0.0212,0.6362,0.0000
 2026-12-14,Premier League,2026-2027,Liverpool,66.9,0.0216,0.6420,0.0000
+2026-12-15,Premier League,2026-2027,Liverpool,66.9,0.0206,0.6406,0.0000
 2026-08-10,Premier League,2026-2027,Manchester City,76.3,0.3082,0.9384,0.0000
 2026-08-11,Premier League,2026-2027,Manchester City,76.3,0.3082,0.9384,0.0000
 2026-08-12,Premier League,2026-2027,Manchester City,76.3,0.3082,0.9384,0.0000
@@ -10486,6 +10556,7 @@ date,league,season,team,proj_pts,title_pct,top4_pct,bottom3_pct
 2026-12-12,Premier League,2026-2027,Manchester City,71.2,0.1212,0.8650,0.0000
 2026-12-13,Premier League,2026-2027,Manchester City,72.5,0.1122,0.9034,0.0000
 2026-12-14,Premier League,2026-2027,Manchester City,72.7,0.1130,0.9034,0.0000
+2026-12-15,Premier League,2026-2027,Manchester City,72.6,0.1136,0.9014,0.0000
 2026-08-10,Premier League,2026-2027,Manchester United,62.9,0.0180,0.4174,0.0004
 2026-08-11,Premier League,2026-2027,Manchester United,62.9,0.0180,0.4174,0.0004
 2026-08-12,Premier League,2026-2027,Manchester United,62.9,0.0180,0.4174,0.0004
@@ -10599,6 +10670,7 @@ date,league,season,team,proj_pts,title_pct,top4_pct,bottom3_pct
 2026-12-12,Premier League,2026-2027,Manchester United,44.1,0.0000,0.0012,0.1032
 2026-12-13,Premier League,2026-2027,Manchester United,44.0,0.0000,0.0006,0.0958
 2026-12-14,Premier League,2026-2027,Manchester United,42.4,0.0000,0.0004,0.1302
+2026-12-15,Premier League,2026-2027,Manchester United,42.2,0.0000,0.0000,0.1324
 2026-08-10,Premier League,2026-2027,Newcastle United,55.3,0.0018,0.1174,0.0146
 2026-08-11,Premier League,2026-2027,Newcastle United,55.3,0.0018,0.1174,0.0146
 2026-08-12,Premier League,2026-2027,Newcastle United,55.3,0.0018,0.1174,0.0146
@@ -10712,6 +10784,7 @@ date,league,season,team,proj_pts,title_pct,top4_pct,bottom3_pct
 2026-12-12,Premier League,2026-2027,Newcastle United,52.4,0.0002,0.0242,0.0044
 2026-12-13,Premier League,2026-2027,Newcastle United,52.4,0.0002,0.0244,0.0026
 2026-12-14,Premier League,2026-2027,Newcastle United,52.5,0.0000,0.0214,0.0034
+2026-12-15,Premier League,2026-2027,Newcastle United,52.7,0.0002,0.0272,0.0020
 2026-08-10,Premier League,2026-2027,Nottingham Forest,46.7,0.0000,0.0126,0.1184
 2026-08-11,Premier League,2026-2027,Nottingham Forest,46.7,0.0000,0.0126,0.1184
 2026-08-12,Premier League,2026-2027,Nottingham Forest,46.7,0.0000,0.0126,0.1184
@@ -10825,6 +10898,7 @@ date,league,season,team,proj_pts,title_pct,top4_pct,bottom3_pct
 2026-12-12,Premier League,2026-2027,Nottingham Forest,45.0,0.0000,0.0020,0.0750
 2026-12-13,Premier League,2026-2027,Nottingham Forest,44.6,0.0000,0.0010,0.0636
 2026-12-14,Premier League,2026-2027,Nottingham Forest,44.8,0.0000,0.0004,0.0558
+2026-12-15,Premier League,2026-2027,Nottingham Forest,44.6,0.0000,0.0008,0.0622
 2026-08-10,Premier League,2026-2027,Sunderland,41.3,0.0000,0.0022,0.3210
 2026-08-11,Premier League,2026-2027,Sunderland,41.3,0.0000,0.0022,0.3208
 2026-08-12,Premier League,2026-2027,Sunderland,41.3,0.0000,0.0022,0.3208
@@ -10938,6 +11012,7 @@ date,league,season,team,proj_pts,title_pct,top4_pct,bottom3_pct
 2026-12-12,Premier League,2026-2027,Sunderland,37.4,0.0000,0.0000,0.4354
 2026-12-13,Premier League,2026-2027,Sunderland,37.6,0.0000,0.0000,0.3752
 2026-12-14,Premier League,2026-2027,Sunderland,37.6,0.0000,0.0000,0.3724
+2026-12-15,Premier League,2026-2027,Sunderland,37.6,0.0000,0.0000,0.3696
 2026-08-10,Premier League,2026-2027,Tottenham Hotspur,46.5,0.0000,0.0132,0.1154
 2026-08-11,Premier League,2026-2027,Tottenham Hotspur,46.5,0.0000,0.0132,0.1154
 2026-08-12,Premier League,2026-2027,Tottenham Hotspur,46.5,0.0000,0.0132,0.1154
@@ -11051,6 +11126,7 @@ date,league,season,team,proj_pts,title_pct,top4_pct,bottom3_pct
 2026-12-12,Premier League,2026-2027,Tottenham Hotspur,51.4,0.0000,0.0174,0.0058
 2026-12-13,Premier League,2026-2027,Tottenham Hotspur,51.5,0.0000,0.0200,0.0048
 2026-12-14,Premier League,2026-2027,Tottenham Hotspur,51.5,0.0000,0.0198,0.0024
+2026-12-15,Premier League,2026-2027,Tottenham Hotspur,49.4,0.0000,0.0082,0.0098
 2026-08-10,Serie A,2026-2027,AC Milan,63.0,0.0062,0.1910,0.0000
 2026-08-11,Serie A,2026-2027,AC Milan,63.0,0.0062,0.1910,0.0000
 2026-08-12,Serie A,2026-2027,AC Milan,63.0,0.0062,0.1910,0.0000
@@ -11164,6 +11240,7 @@ date,league,season,team,proj_pts,title_pct,top4_pct,bottom3_pct
 2026-12-12,Serie A,2026-2027,AC Milan,73.6,0.0310,0.6240,0.0000
 2026-12-13,Serie A,2026-2027,AC Milan,73.5,0.0442,0.5734,0.0000
 2026-12-14,Serie A,2026-2027,AC Milan,73.3,0.0372,0.5592,0.0000
+2026-12-15,Serie A,2026-2027,AC Milan,73.1,0.0378,0.5932,0.0000
 2026-08-10,Serie A,2026-2027,Atalanta,68.3,0.0250,0.4380,0.0000
 2026-08-11,Serie A,2026-2027,Atalanta,68.3,0.0250,0.4380,0.0000
 2026-08-12,Serie A,2026-2027,Atalanta,68.3,0.0250,0.4380,0.0000
@@ -11277,6 +11354,7 @@ date,league,season,team,proj_pts,title_pct,top4_pct,bottom3_pct
 2026-12-12,Serie A,2026-2027,Atalanta,58.1,0.0000,0.0162,0.0000
 2026-12-13,Serie A,2026-2027,Atalanta,58.2,0.0002,0.0152,0.0002
 2026-12-14,Serie A,2026-2027,Atalanta,59.6,0.0000,0.0184,0.0000
+2026-12-15,Serie A,2026-2027,Atalanta,59.8,0.0002,0.0252,0.0000
 2026-08-10,Serie A,2026-2027,Bologna,51.8,0.0004,0.0138,0.0118
 2026-08-11,Serie A,2026-2027,Bologna,51.8,0.0004,0.0138,0.0118
 2026-08-12,Serie A,2026-2027,Bologna,51.8,0.0004,0.0138,0.0118
@@ -11390,6 +11468,7 @@ date,league,season,team,proj_pts,title_pct,top4_pct,bottom3_pct
 2026-12-12,Serie A,2026-2027,Bologna,55.5,0.0000,0.0056,0.0000
 2026-12-13,Serie A,2026-2027,Bologna,54.2,0.0000,0.0018,0.0002
 2026-12-14,Serie A,2026-2027,Bologna,54.5,0.0000,0.0012,0.0002
+2026-12-15,Serie A,2026-2027,Bologna,54.4,0.0000,0.0030,0.0006
 2026-08-10,Serie A,2026-2027,Cagliari,41.0,0.0000,0.0006,0.1870
 2026-08-11,Serie A,2026-2027,Cagliari,41.0,0.0000,0.0006,0.1870
 2026-08-12,Serie A,2026-2027,Cagliari,41.0,0.0000,0.0006,0.1870
@@ -11503,6 +11582,7 @@ date,league,season,team,proj_pts,title_pct,top4_pct,bottom3_pct
 2026-12-12,Serie A,2026-2027,Cagliari,39.9,0.0000,0.0000,0.1016
 2026-12-13,Serie A,2026-2027,Cagliari,40.0,0.0000,0.0000,0.1104
 2026-12-14,Serie A,2026-2027,Cagliari,40.1,0.0000,0.0000,0.1094
+2026-12-15,Serie A,2026-2027,Cagliari,39.9,0.0000,0.0000,0.1146
 2026-08-10,Serie A,2026-2027,Como,71.7,0.0602,0.6302,0.0000
 2026-08-11,Serie A,2026-2027,Como,71.7,0.0602,0.6302,0.0000
 2026-08-12,Serie A,2026-2027,Como,71.7,0.0602,0.6302,0.0000
@@ -11616,6 +11696,7 @@ date,league,season,team,proj_pts,title_pct,top4_pct,bottom3_pct
 2026-12-12,Serie A,2026-2027,Como,71.9,0.0136,0.5062,0.0000
 2026-12-13,Serie A,2026-2027,Como,73.4,0.0400,0.5704,0.0000
 2026-12-14,Serie A,2026-2027,Como,73.4,0.0386,0.5684,0.0000
+2026-12-15,Serie A,2026-2027,Como,73.3,0.0360,0.6134,0.0000
 2026-08-10,Serie A,2026-2027,Fiorentina,49.5,0.0000,0.0054,0.0258
 2026-08-11,Serie A,2026-2027,Fiorentina,49.5,0.0000,0.0054,0.0258
 2026-08-12,Serie A,2026-2027,Fiorentina,49.5,0.0000,0.0054,0.0258
@@ -11729,6 +11810,7 @@ date,league,season,team,proj_pts,title_pct,top4_pct,bottom3_pct
 2026-12-12,Serie A,2026-2027,Fiorentina,43.8,0.0000,0.0000,0.0326
 2026-12-13,Serie A,2026-2027,Fiorentina,41.8,0.0000,0.0000,0.0670
 2026-12-14,Serie A,2026-2027,Fiorentina,41.6,0.0000,0.0000,0.0684
+2026-12-15,Serie A,2026-2027,Fiorentina,41.8,0.0000,0.0000,0.0776
 2026-08-10,Serie A,2026-2027,Frosinone,40.0,0.0000,0.0002,0.2244
 2026-08-11,Serie A,2026-2027,Frosinone,40.0,0.0000,0.0002,0.2244
 2026-08-12,Serie A,2026-2027,Frosinone,40.0,0.0000,0.0002,0.2244
@@ -11842,6 +11924,7 @@ date,league,season,team,proj_pts,title_pct,top4_pct,bottom3_pct
 2026-12-12,Serie A,2026-2027,Frosinone,60.2,0.0000,0.0334,0.0000
 2026-12-13,Serie A,2026-2027,Frosinone,60.4,0.0002,0.0282,0.0000
 2026-12-14,Serie A,2026-2027,Frosinone,60.3,0.0004,0.0312,0.0000
+2026-12-15,Serie A,2026-2027,Frosinone,60.3,0.0002,0.0338,0.0000
 2026-08-10,Serie A,2026-2027,Genoa,43.7,0.0000,0.0006,0.1022
 2026-08-11,Serie A,2026-2027,Genoa,43.7,0.0000,0.0006,0.1020
 2026-08-12,Serie A,2026-2027,Genoa,43.7,0.0000,0.0006,0.1020
@@ -11955,6 +12038,7 @@ date,league,season,team,proj_pts,title_pct,top4_pct,bottom3_pct
 2026-12-12,Serie A,2026-2027,Genoa,43.9,0.0000,0.0000,0.0288
 2026-12-13,Serie A,2026-2027,Genoa,44.0,0.0000,0.0000,0.0302
 2026-12-14,Serie A,2026-2027,Genoa,42.6,0.0000,0.0000,0.0430
+2026-12-15,Serie A,2026-2027,Genoa,42.2,0.0000,0.0000,0.0554
 2026-08-10,Serie A,2026-2027,Inter Milan,84.8,0.6828,0.9812,0.0000
 2026-08-11,Serie A,2026-2027,Inter Milan,84.8,0.6830,0.9812,0.0000
 2026-08-12,Serie A,2026-2027,Inter Milan,84.8,0.6830,0.9812,0.0000
@@ -12068,6 +12152,7 @@ date,league,season,team,proj_pts,title_pct,top4_pct,bottom3_pct
 2026-12-12,Serie A,2026-2027,Inter Milan,86.7,0.7292,0.9938,0.0000
 2026-12-13,Serie A,2026-2027,Inter Milan,84.7,0.6728,0.9812,0.0000
 2026-12-14,Serie A,2026-2027,Inter Milan,84.7,0.6772,0.9846,0.0000
+2026-12-15,Serie A,2026-2027,Inter Milan,84.8,0.6906,0.9872,0.0000
 2026-08-10,Serie A,2026-2027,Juventus,76.7,0.1714,0.8436,0.0000
 2026-08-11,Serie A,2026-2027,Juventus,76.7,0.1712,0.8436,0.0000
 2026-08-12,Serie A,2026-2027,Juventus,76.7,0.1712,0.8436,0.0000
@@ -12181,6 +12266,7 @@ date,league,season,team,proj_pts,title_pct,top4_pct,bottom3_pct
 2026-12-12,Serie A,2026-2027,Juventus,69.9,0.0084,0.3784,0.0000
 2026-12-13,Serie A,2026-2027,Juventus,70.1,0.0128,0.3550,0.0000
 2026-12-14,Serie A,2026-2027,Juventus,70.0,0.0142,0.3554,0.0000
+2026-12-15,Serie A,2026-2027,Juventus,67.0,0.0044,0.2040,0.0000
 2026-08-10,Serie A,2026-2027,Lazio,52.3,0.0002,0.0118,0.0092
 2026-08-11,Serie A,2026-2027,Lazio,52.3,0.0002,0.0118,0.0092
 2026-08-12,Serie A,2026-2027,Lazio,52.3,0.0002,0.0118,0.0092
@@ -12294,6 +12380,7 @@ date,league,season,team,proj_pts,title_pct,top4_pct,bottom3_pct
 2026-12-12,Serie A,2026-2027,Lazio,71.4,0.0188,0.4670,0.0000
 2026-12-13,Serie A,2026-2027,Lazio,73.6,0.0470,0.5712,0.0000
 2026-12-14,Serie A,2026-2027,Lazio,73.7,0.0518,0.5926,0.0000
+2026-12-15,Serie A,2026-2027,Lazio,73.8,0.0532,0.6192,0.0000
 2026-08-10,Serie A,2026-2027,Lecce,34.0,0.0000,0.0000,0.5298
 2026-08-11,Serie A,2026-2027,Lecce,34.0,0.0000,0.0000,0.5298
 2026-08-12,Serie A,2026-2027,Lecce,34.0,0.0000,0.0000,0.5298
@@ -12407,6 +12494,7 @@ date,league,season,team,proj_pts,title_pct,top4_pct,bottom3_pct
 2026-12-12,Serie A,2026-2027,Lecce,33.3,0.0000,0.0000,0.4936
 2026-12-13,Serie A,2026-2027,Lecce,33.3,0.0000,0.0000,0.5016
 2026-12-14,Serie A,2026-2027,Lecce,33.4,0.0000,0.0000,0.4984
+2026-12-15,Serie A,2026-2027,Lecce,33.5,0.0000,0.0000,0.5092
 2026-08-10,Serie A,2026-2027,Monza,28.3,0.0000,0.0000,0.8360
 2026-08-11,Serie A,2026-2027,Monza,28.3,0.0000,0.0000,0.8364
 2026-08-12,Serie A,2026-2027,Monza,28.3,0.0000,0.0000,0.8364
@@ -12520,6 +12608,7 @@ date,league,season,team,proj_pts,title_pct,top4_pct,bottom3_pct
 2026-12-12,Serie A,2026-2027,Monza,36.5,0.0000,0.0000,0.2492
 2026-12-13,Serie A,2026-2027,Monza,36.4,0.0000,0.0000,0.2668
 2026-12-14,Serie A,2026-2027,Monza,36.5,0.0000,0.0000,0.2660
+2026-12-15,Serie A,2026-2027,Monza,39.8,0.0000,0.0000,0.1216
 2026-08-10,Serie A,2026-2027,Napoli,69.0,0.0314,0.4626,0.0000
 2026-08-11,Serie A,2026-2027,Napoli,69.0,0.0314,0.4622,0.0000
 2026-08-12,Serie A,2026-2027,Napoli,69.0,0.0314,0.4622,0.0000
@@ -12633,6 +12722,7 @@ date,league,season,team,proj_pts,title_pct,top4_pct,bottom3_pct
 2026-12-12,Serie A,2026-2027,Napoli,61.6,0.0002,0.0490,0.0000
 2026-12-13,Serie A,2026-2027,Napoli,61.4,0.0010,0.0414,0.0000
 2026-12-14,Serie A,2026-2027,Napoli,60.9,0.0000,0.0310,0.0000
+2026-12-15,Serie A,2026-2027,Napoli,60.7,0.0000,0.0322,0.0000
 2026-08-10,Serie A,2026-2027,Parma,35.0,0.0000,0.0000,0.4808
 2026-08-11,Serie A,2026-2027,Parma,35.0,0.0000,0.0000,0.4808
 2026-08-12,Serie A,2026-2027,Parma,35.0,0.0000,0.0000,0.4808
@@ -12746,6 +12836,7 @@ date,league,season,team,proj_pts,title_pct,top4_pct,bottom3_pct
 2026-12-12,Serie A,2026-2027,Parma,27.1,0.0000,0.0000,0.8568
 2026-12-13,Serie A,2026-2027,Parma,29.6,0.0000,0.0000,0.7412
 2026-12-14,Serie A,2026-2027,Parma,29.5,0.0000,0.0000,0.7472
+2026-12-15,Serie A,2026-2027,Parma,29.3,0.0000,0.0000,0.7854
 2026-08-10,Serie A,2026-2027,Roma,68.0,0.0224,0.4162,0.0000
 2026-08-11,Serie A,2026-2027,Roma,68.0,0.0224,0.4166,0.0000
 2026-08-12,Serie A,2026-2027,Roma,68.0,0.0224,0.4166,0.0000
@@ -12859,6 +12950,7 @@ date,league,season,team,proj_pts,title_pct,top4_pct,bottom3_pct
 2026-12-12,Serie A,2026-2027,Roma,80.3,0.1988,0.9264,0.0000
 2026-12-13,Serie A,2026-2027,Roma,78.3,0.1818,0.8622,0.0000
 2026-12-14,Serie A,2026-2027,Roma,78.2,0.1806,0.8580,0.0000
+2026-12-15,Serie A,2026-2027,Roma,78.3,0.1776,0.8888,0.0000
 2026-08-10,Serie A,2026-2027,Sassuolo,45.6,0.0000,0.0018,0.0734
 2026-08-11,Serie A,2026-2027,Sassuolo,45.5,0.0000,0.0018,0.0734
 2026-08-12,Serie A,2026-2027,Sassuolo,45.5,0.0000,0.0018,0.0734
@@ -12972,6 +13064,7 @@ date,league,season,team,proj_pts,title_pct,top4_pct,bottom3_pct
 2026-12-12,Serie A,2026-2027,Sassuolo,37.2,0.0000,0.0000,0.2230
 2026-12-13,Serie A,2026-2027,Sassuolo,37.2,0.0000,0.0000,0.2420
 2026-12-14,Serie A,2026-2027,Sassuolo,37.1,0.0000,0.0000,0.2474
+2026-12-15,Serie A,2026-2027,Sassuolo,37.3,0.0000,0.0000,0.2560
 2026-08-10,Serie A,2026-2027,Torino,42.8,0.0000,0.0006,0.1304
 2026-08-11,Serie A,2026-2027,Torino,42.8,0.0000,0.0006,0.1302
 2026-08-12,Serie A,2026-2027,Torino,42.8,0.0000,0.0006,0.1302
@@ -13085,6 +13178,7 @@ date,league,season,team,proj_pts,title_pct,top4_pct,bottom3_pct
 2026-12-12,Serie A,2026-2027,Torino,41.0,0.0000,0.0000,0.0688
 2026-12-13,Serie A,2026-2027,Torino,41.6,0.0000,0.0000,0.0652
 2026-12-14,Serie A,2026-2027,Torino,41.7,0.0000,0.0000,0.0652
+2026-12-15,Serie A,2026-2027,Torino,41.8,0.0000,0.0000,0.0700
 2026-08-10,Serie A,2026-2027,Udinese,45.9,0.0000,0.0024,0.0564
 2026-08-11,Serie A,2026-2027,Udinese,45.9,0.0000,0.0024,0.0564
 2026-08-12,Serie A,2026-2027,Udinese,45.9,0.0000,0.0024,0.0564
@@ -13198,6 +13292,7 @@ date,league,season,team,proj_pts,title_pct,top4_pct,bottom3_pct
 2026-12-12,Serie A,2026-2027,Udinese,31.7,0.0000,0.0000,0.5974
 2026-12-13,Serie A,2026-2027,Udinese,31.9,0.0000,0.0000,0.6028
 2026-12-14,Serie A,2026-2027,Udinese,31.9,0.0000,0.0000,0.5944
+2026-12-15,Serie A,2026-2027,Udinese,31.9,0.0000,0.0000,0.6126
 2026-08-10,Serie A,2026-2027,Venezia,37.7,0.0000,0.0000,0.3328
 2026-08-11,Serie A,2026-2027,Venezia,37.7,0.0000,0.0000,0.3328
 2026-08-12,Serie A,2026-2027,Venezia,37.7,0.0000,0.0000,0.3328
@@ -13311,3 +13406,4 @@ date,league,season,team,proj_pts,title_pct,top4_pct,bottom3_pct
 2026-12-12,Serie A,2026-2027,Venezia,35.2,0.0000,0.0000,0.3482
 2026-12-13,Serie A,2026-2027,Venezia,35.1,0.0000,0.0000,0.3724
 2026-12-14,Serie A,2026-2027,Venezia,35.1,0.0000,0.0000,0.3604
+2026-12-15,Serie A,2026-2027,Venezia,35.0,0.0000,0.0000,0.3970
